@@ -1,0 +1,113 @@
+{
+    "music": {
+        "shuffle": false,
+        "tracks": [
+            {
+                "artist": "PrimeCore Studio",
+                "title": "PrimeMusic 01",
+                "url": "music/music0.mp3",
+                "cover": "https://i.postimg.cc/xdBgHNS2/prime-logo-transparent.jpg"
+            },
+            {
+                "artist": "PrimeCore Studio",
+                "title": "PrimeMusic 02",
+                "url": "music/music1.mp3",
+                "cover": "https://i.postimg.cc/xdBgHNS2/prime-logo-transparent.jpg"
+            }
+        ],
+        "enabled": true,
+        "volume": 0.47
+    },
+    "news": [
+        {
+            "title": "Server Launch!",
+            "date": "2026-11-15",
+            "body": "Welcome to our new city. Join the Discord for updates and whitelist applications."
+        },
+        {
+            "title": "New Police Department",
+            "date": "2026-11-10",
+            "body": "LSPD is now hiring. Apply on Discord."
+        }
+    ],
+    "keybinds": [
+        {
+            "key": "F1",
+            "action": "Phone"
+        },
+        {
+            "key": "F2",
+            "action": "Inventory"
+        },
+        {
+            "key": "F3",
+            "action": "Emotes"
+        },
+        {
+            "key": "M",
+            "action": "Map"
+        },
+        {
+            "key": "T",
+            "action": "Chat"
+        },
+        {
+            "key": "X",
+            "action": "Hands up"
+        },
+        {
+            "key": "L",
+            "action": "Lock vehicle"
+        },
+        {
+            "key": "Z",
+            "action": "Voice range"
+        }
+    ],
+    "staff": [
+        {
+            "name": "PrimeCore Studio",
+            "avatar": "https://i.postimg.cc/xdBgHNS2/prime-logo-transparent.jpg",
+            "role": "Owner"
+        },
+        {
+            "name": "PrimeCore Studio",
+            "avatar": "https://i.postimg.cc/xdBgHNS2/prime-logo-transparent.jpg",
+            "role": "Head Admin"
+        },
+        {
+            "name": "PrimeCore Studio",
+            "avatar": "https://i.postimg.cc/xdBgHNS2/prime-logo-transparent.jpg",
+            "role": "Developer"
+        }
+    ],
+    "rules": [
+        "Respect all players and staff.",
+        "No RDM (Random Deathmatch) or VDM (Vehicle Deathmatch).",
+        "Stay in character at all times.",
+        "No metagaming or powergaming.",
+        "Use of cheats or exploits = permanent ban."
+    ],
+    "general": {
+        "statusLabel": "FiveM Public",
+        "tagline": "Powered by PrimeCore Studio",
+        "tiktok": "https://tiktok.com/@PrimeCoreStudio",
+        "backgrounds": [],
+        "backgroundType": "video",
+        "accentColor": "#38bdf8",
+        "videoVolume": 0.3,
+        "videoSound": false,
+        "logo": "assets/logo.svg",
+        "backgroundVideo": "videos/background.webm",
+        "discord": "https://discord.gg/BAThtnjh5F",
+        "website": "https://primecorestudio.shop/",
+        "instagram": "https://instagram.com/PrimeCoreStudio",
+        "youtube": "https://youtube.com/@PrimeCoreStudio",
+        "serverName": "Prime RP"
+    },
+    "tips": [
+        "Press F1 to open the phone.",
+        "Join our Discord for whitelist applications.",
+        "Read the rules before you start roleplaying."
+    ]
+}
