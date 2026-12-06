@@ -1,0 +1,3 @@
+# Large media - add your own background video locally (not stored in the repo)
+html/videos/*.webm
+html/videos/*.mp4
