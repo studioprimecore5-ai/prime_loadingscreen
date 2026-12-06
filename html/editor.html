@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- Prime Loadingscreen | PrimeCore Studio -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prime Loadingscreen Editor</title>
+  <link rel="stylesheet" href="editor.css">
+</head>
+<body>
+  <div class="editor" id="editor">
+    <header>
+      <h2>Prime Loadingscreen <small>by PrimeCore Studio</small></h2>
+      <div class="actions">
+        <button class="btn" id="previewBtn">&#9654; Preview</button>
+        <button class="btn primary" id="saveBtn">Save</button>
+        <button class="btn" id="closeBtn">Close</button>
+      </div>
+    </header>
+    <div class="main">
+      <nav id="nav">
+        <button data-tab="general" class="active">General</button>
+        <button data-tab="music">Music</button>
+        <button data-tab="keybinds">Keybinds</button>
+        <button data-tab="rules">Rules</button>
+        <button data-tab="staff">Staff</button>
+        <button data-tab="news">News</button>
+        <button data-tab="tips">Tips</button>
+      </nav>
+      <section id="content"></section>
+    </div>
+  </div>
+  <div class="preview" id="preview">
+    <iframe id="previewFrame" title="Loading screen preview"></iframe>
+    <div class="preview-bar">
+      <span>PREVIEW &middot; unsaved changes included &middot; ESC to go back</span>
+      <button class="btn small" id="previewSave">Save</button>
+      <button class="btn small primary" id="previewClose">Back to editor</button>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="editor.js"></script>
+</body>
+</html>
