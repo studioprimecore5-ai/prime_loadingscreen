@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="150 125 300 360" width="300" height="360">
+  <title>PrimeCore Studio</title>
+  <defs>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6f6ff"/>
+      <stop offset="1" stop-color="#86d3f7"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2fb4f2"/>
+      <stop offset="1" stop-color="#0b86cf"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a6eae"/>
+      <stop offset="1" stop-color="#0a5288"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#030a14" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#030a14" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+
+  <!-- floor shadow -->
+  <ellipse cx="300" cy="468" rx="112" ry="11" fill="url(#shadow)"/>
+
+  <!-- cube -->
+  <polygon points="300,135 437,213 300,292 163,213" fill="url(#top)"/>
+  <polygon points="163,213 300,292 300,450 163,372" fill="url(#left)"/>
+  <polygon points="300,292 437,213 437,372 300,450" fill="url(#right)"/>
+  <!-- edge highlights -->
+  <polyline points="163,213 300,135 437,213" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="163,213 300,292 437,213" fill="none" stroke="#d9f2ff" stroke-opacity="0.8" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="300" y1="292" x2="300" y2="450" stroke="#7fd0f7" stroke-opacity="0.5" stroke-width="1.5"/>
+
+  <!-- P (shadow + letter) -->
+  <path fill="#0b2a45" fill-rule="evenodd" transform="translate(9 9)"
+        d="M252,230 H312 A50,50 0 0 1 312,330 H293 V362 H252 Z M293,264 H312 A18,18 0 0 1 312,300 H293 Z"/>
+  <path fill="#ffffff" fill-rule="evenodd"
+        d="M252,230 H312 A50,50 0 0 1 312,330 H293 V362 H252 Z M293,264 H312 A18,18 0 0 1 312,300 H293 Z"/>
+
+  <!-- inner counter of the P -->
+  <path fill="#7fd0f6" d="M293,264 H312 A18,18 0 0 1 312,300 H293 Z"/>
+  <path fill="#0b2a45" d="M293,264 H312 A18,18 0 0 1 318,265 H301 V300 H293 Z"/>
+
+  <!-- dot -->
+  <circle cx="313" cy="281" r="9" fill="#1ea4ec" stroke="#0b2a45" stroke-width="3"/>
+</svg>
